@@ -4,6 +4,12 @@ All notable changes to 10000speedtest will be documented in this file.
 
 The format is based loosely on Keep a Changelog, and versions are recorded using repository tags.
 
+## [0.6.1]
+
+### Security
+
+- Built with Go 1.26.11. Release 0.6.0 was built with Go 1.25.0, whose standard library has 35 known vulnerabilities that `govulncheck` reports as reachable from 10000speedtest.
+
 ## [0.6.0]
 
 ### Added

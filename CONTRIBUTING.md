@@ -15,7 +15,7 @@ that network. Unit tests use a local mock server and run anywhere.
 
 ### Requirements
 
-- Go 1.25+
+- Go 1.26+
 - golangci-lint
 - mulint (optional; `make lint` runs it when it is on your `PATH`)
 
