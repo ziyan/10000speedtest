@@ -1,6 +1,6 @@
 module github.com/ziyan/10000speedtest
 
-go 1.25.0
+go 1.26.11
 
 require github.com/op/go-logging v0.0.0-20160315200505-970db520ece7
 
